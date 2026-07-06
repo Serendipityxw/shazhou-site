@@ -1,0 +1,622 @@
+{
+  "江苏": {
+    "大数据与会计": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 404,
+        "minRank": 68291
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 436,
+        "minRank": 208072
+      }
+    },
+    "电气自动化技术": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 403,
+        "minRank": 68512
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 430,
+        "minRank": 211779
+      }
+    },
+    "机械制造及自动化": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 401,
+        "minRank": 68911
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 431,
+        "minRank": 211193
+      }
+    },
+    "集成电路技术": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 393,
+        "minRank": 70636
+      }
+    },
+    "计算机网络技术": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 407,
+        "minRank": 67676
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 430,
+        "minRank": 211779
+      }
+    },
+    "建筑工程技术": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 393,
+        "minRank": 70636
+      }
+    },
+    "建筑室内设计": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 397,
+        "minRank": 69749
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 425,
+        "minRank": 214537
+      }
+    },
+    "市场营销": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 394,
+        "minRank": 70424
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 419,
+        "minRank": 217528
+      }
+    },
+    "现代物流管理": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 399,
+        "minRank": 69319
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 422,
+        "minRank": 216099
+      }
+    },
+    "新能源汽车技术": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 398,
+        "minRank": 69534
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 428,
+        "minRank": 212890
+      }
+    },
+    "服装设计与工艺": {
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 420,
+        "minRank": 217053
+      }
+    },
+    "工业机器人技术": {
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 420,
+        "minRank": 217053
+      }
+    }
+  },
+  "安徽": {
+    "国际经济与贸易": {
+      "history": {
+        "schoolLineScore": 346,
+        "schoolLineRank": 100713,
+        "controlLine": 200,
+        "groupCode": "2235（L001）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 346,
+        "minRank": 100774
+      },
+      "physics": {
+        "schoolLineScore": 409,
+        "schoolLineRank": 237989,
+        "controlLine": 200,
+        "groupCode": "2235（W001）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 409,
+        "minRank": 238632
+      }
+    },
+    "机械制造及自动化": {
+      "history": {
+        "schoolLineScore": 346,
+        "schoolLineRank": 100713,
+        "controlLine": 200,
+        "groupCode": "2235（L001）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 353,
+        "minRank": 97852
+      },
+      "physics": {
+        "schoolLineScore": 409,
+        "schoolLineRank": 237989,
+        "controlLine": 200,
+        "groupCode": "2235（W001）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 413,
+        "minRank": 234997
+      }
+    },
+    "建筑室内设计": {
+      "history": {
+        "schoolLineScore": 346,
+        "schoolLineRank": 100713,
+        "controlLine": 200,
+        "groupCode": "2235（L001）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 357,
+        "minRank": 96205
+      },
+      "physics": {
+        "schoolLineScore": 409,
+        "schoolLineRank": 237989,
+        "controlLine": 200,
+        "groupCode": "2235（W001）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 421,
+        "minRank": 227261
+      }
+    },
+    "现代纺织技术": {
+      "history": {
+        "schoolLineScore": 346,
+        "schoolLineRank": 100713,
+        "controlLine": 200,
+        "groupCode": "2235（L001）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 346,
+        "minRank": 100774
+      },
+      "physics": {
+        "schoolLineScore": 409,
+        "schoolLineRank": 237989,
+        "controlLine": 200,
+        "groupCode": "2235（W001）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 410,
+        "minRank": 237731
+      }
+    }
+  },
+  "山东": {
+    "电气自动化技术": {
+      "physics": {
+        "schoolLineScore": 421,
+        "schoolLineRank": 368398,
+        "controlLine": 150,
+        "groupCode": null,
+        "subjectRequirement": "不限",
+        "minScore": 430,
+        "minRank": 350767
+      }
+    },
+    "电子商务": {
+      "physics": {
+        "schoolLineScore": 421,
+        "schoolLineRank": 368398,
+        "controlLine": 150,
+        "groupCode": null,
+        "subjectRequirement": "不限",
+        "minScore": 421,
+        "minRank": 370476
+      }
+    },
+    "环境监测技术": {
+      "physics": {
+        "schoolLineScore": 421,
+        "schoolLineRank": 368398,
+        "controlLine": 150,
+        "groupCode": null,
+        "subjectRequirement": "不限",
+        "minScore": 424,
+        "minRank": 363949
+      }
+    },
+    "新能源汽车技术": {
+      "physics": {
+        "schoolLineScore": 421,
+        "schoolLineRank": 368398,
+        "controlLine": 150,
+        "groupCode": null,
+        "subjectRequirement": "不限",
+        "minScore": 434,
+        "minRank": 341879
+      }
+    }
+  },
+  "河南": {
+    "环境监测技术": {
+      "physics": {
+        "schoolLineScore": 367,
+        "schoolLineRank": 377065,
+        "controlLine": 185,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "minScore": 371,
+        "minRank": 370743
+      },
+      "history": {
+        "schoolLineScore": 368,
+        "schoolLineRank": 160737,
+        "controlLine": 185,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "minScore": 371,
+        "minRank": 157276
+      }
+    },
+    "机电一体化技术": {
+      "physics": {
+        "schoolLineScore": 367,
+        "schoolLineRank": 377065,
+        "controlLine": 185,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "minScore": 374,
+        "minRank": 365905
+      },
+      "history": {
+        "schoolLineScore": 368,
+        "schoolLineRank": 160737,
+        "controlLine": 185,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "minScore": 376,
+        "minRank": 151664
+      }
+    },
+    "计算机网络技术": {
+      "physics": {
+        "schoolLineScore": 367,
+        "schoolLineRank": 377065,
+        "controlLine": 185,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "minScore": 376,
+        "minRank": 362696
+      },
+      "history": {
+        "schoolLineScore": 368,
+        "schoolLineRank": 160737,
+        "controlLine": 185,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "minScore": 375,
+        "minRank": 152758
+      }
+    },
+    "建筑工程技术": {
+      "physics": {
+        "schoolLineScore": 367,
+        "schoolLineRank": 377065,
+        "controlLine": 185,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "minScore": 367,
+        "minRank": 377065
+      },
+      "history": {
+        "schoolLineScore": 368,
+        "schoolLineRank": 160737,
+        "controlLine": 185,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "minScore": 368,
+        "minRank": 160737
+      }
+    },
+    "市场营销": {
+      "physics": {
+        "schoolLineScore": 367,
+        "schoolLineRank": 377065,
+        "controlLine": 185,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "minScore": 369,
+        "minRank": 373892
+      },
+      "history": {
+        "schoolLineScore": 368,
+        "schoolLineRank": 160737,
+        "controlLine": 185,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "minScore": 368,
+        "minRank": 160737
+      }
+    }
+  },
+  "广西": {
+    "大数据与会计": {
+      "history": {
+        "schoolLineScore": 303,
+        "schoolLineRank": 104730,
+        "controlLine": 200,
+        "groupCode": "（101）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 313,
+        "minRank": 100188
+      },
+      "physics": {
+        "schoolLineScore": 319,
+        "schoolLineRank": 203950,
+        "controlLine": 200,
+        "groupCode": "（102）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 330,
+        "minRank": 195743
+      }
+    },
+    "服装设计与工艺": {
+      "history": {
+        "schoolLineScore": 303,
+        "schoolLineRank": 104730,
+        "controlLine": 200,
+        "groupCode": "（101）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 316,
+        "minRank": 98730
+      },
+      "physics": {
+        "schoolLineScore": 319,
+        "schoolLineRank": 203950,
+        "controlLine": 200,
+        "groupCode": "（102）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 324,
+        "minRank": 200284
+      }
+    },
+    "工程造价": {
+      "history": {
+        "schoolLineScore": 303,
+        "schoolLineRank": 104730,
+        "controlLine": 200,
+        "groupCode": "（101）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 328,
+        "minRank": 92490
+      },
+      "physics": {
+        "schoolLineScore": 319,
+        "schoolLineRank": 203950,
+        "controlLine": 200,
+        "groupCode": "（102）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 319,
+        "minRank": 203950
+      }
+    },
+    "市场营销": {
+      "history": {
+        "schoolLineScore": 303,
+        "schoolLineRank": 104730,
+        "controlLine": 200,
+        "groupCode": "（101）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 303,
+        "minRank": 104730
+      },
+      "physics": {
+        "schoolLineScore": 319,
+        "schoolLineRank": 203950,
+        "controlLine": 200,
+        "groupCode": "（102）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 320,
+        "minRank": 203199
+      }
+    }
+  },
+  "贵州": {
+    "服装设计与工艺": {
+      "history": {
+        "schoolLineScore": 304,
+        "schoolLineRank": 91957,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 376,
+        "minRank": 71926
+      },
+      "physics": {
+        "schoolLineScore": 284,
+        "schoolLineRank": 203921,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 320,
+        "minRank": 192041
+      }
+    },
+    "集成电路技术": {
+      "history": {
+        "schoolLineScore": 304,
+        "schoolLineRank": 91957,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 312,
+        "minRank": 90623
+      },
+      "physics": {
+        "schoolLineScore": 284,
+        "schoolLineRank": 203921,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 284,
+        "minRank": 203921
+      }
+    },
+    "建筑智能化工程技术": {
+      "history": {
+        "schoolLineScore": 304,
+        "schoolLineRank": 91957,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 304,
+        "minRank": 91934
+      },
+      "physics": {
+        "schoolLineScore": 284,
+        "schoolLineRank": 203921,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 314,
+        "minRank": 194272
+      }
+    },
+    "现代物流管理": {
+      "history": {
+        "schoolLineScore": 304,
+        "schoolLineRank": 91957,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 304,
+        "minRank": 91957
+      },
+      "physics": {
+        "schoolLineScore": 284,
+        "schoolLineRank": 203921,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 309,
+        "minRank": 196354
+      }
+    },
+    "新能源汽车技术": {
+      "history": {
+        "schoolLineScore": 304,
+        "schoolLineRank": 91957,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 388,
+        "minRank": 67060
+      },
+      "physics": {
+        "schoolLineScore": 284,
+        "schoolLineRank": 203921,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 322,
+        "minRank": 190875
+      }
+    }
+  }
+}

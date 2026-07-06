@@ -1,0 +1,4682 @@
+[
+  {
+    "id": "江苏-专科批-数字化设计与制造技术",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "数字化设计与制造技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "智能制造",
+    "officialDirection": "智能制造",
+    "historyCode": "25",
+    "physicsCode": "25",
+    "plan2026": {
+      "history": 14,
+      "physics": 28
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-建筑室内设计",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "建筑室内设计",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "土木建筑",
+    "officialDirection": "土木建筑",
+    "historyCode": "38",
+    "physicsCode": "02",
+    "plan2026": {
+      "history": 6,
+      "physics": 11
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 411,
+        "minRank": 73532,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 396,
+        "minRank": 242617,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 397,
+        "minRank": 69749,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 425,
+        "minRank": 214537,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-建筑工程技术",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "建筑工程技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "土木建筑",
+    "officialDirection": "土木建筑",
+    "historyCode": "39",
+    "physicsCode": "03",
+    "plan2026": {
+      "history": 6,
+      "physics": 12
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 408,
+        "minRank": 74167,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 389,
+        "minRank": 244356,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 393,
+        "minRank": 70636,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-工程造价",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "工程造价",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "土木建筑",
+    "officialDirection": "土木建筑",
+    "historyCode": "40",
+    "physicsCode": "04",
+    "plan2026": {
+      "history": 6,
+      "physics": 11
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 408,
+        "minRank": 74167,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 389,
+        "minRank": 244356,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-纺织品检验与贸易",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "纺织品检验与贸易",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "现代纺织",
+    "officialDirection": "现代纺织",
+    "historyCode": "45",
+    "physicsCode": "09",
+    "plan2026": {
+      "history": 9,
+      "physics": 18
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 408,
+        "minRank": 74167,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 386,
+        "minRank": 245059,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": 383,
+        "minRank": 77747,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": 397,
+        "minRank": 200561,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-服装设计与工艺",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "服装设计与工艺",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "现代纺织",
+    "officialDirection": "现代纺织",
+    "historyCode": "46",
+    "physicsCode": "10",
+    "plan2026": {
+      "history": 8,
+      "physics": 14
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 420,
+        "minRank": 217053,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-环境监测技术",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "环境监测技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "绿色低碳",
+    "officialDirection": "绿色低碳",
+    "historyCode": "47",
+    "physicsCode": "11",
+    "plan2026": {
+      "history": 6,
+      "physics": 13
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 410,
+        "minRank": 73721,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 385,
+        "minRank": 245275,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": "报考该专业有色盲要求，具体请查阅学校招生章程。"
+  },
+  {
+    "id": "江苏-专科批-应用化工技术",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "应用化工技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "绿色低碳",
+    "officialDirection": "绿色低碳",
+    "historyCode": "48",
+    "physicsCode": "12",
+    "plan2026": {
+      "history": 7,
+      "physics": 16
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": "报考该专业有色盲要求，具体请查阅学校招生章程。"
+  },
+  {
+    "id": "江苏-专科批-电气自动化技术",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "电气自动化技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "智能制造",
+    "officialDirection": "智能制造",
+    "historyCode": "49",
+    "physicsCode": "13",
+    "plan2026": {
+      "history": 5,
+      "physics": 36
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 433,
+        "minRank": 68860,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 437,
+        "minRank": 225539,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 403,
+        "minRank": 68512,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 430,
+        "minRank": 211779,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-电子信息工程技术",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "电子信息工程技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "信息技术",
+    "officialDirection": "信息技术",
+    "historyCode": "50",
+    "physicsCode": "14",
+    "plan2026": {
+      "history": 5,
+      "physics": 25
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 417,
+        "minRank": 72276,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 420,
+        "minRank": 234327,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-计算机网络技术",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "计算机网络技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "信息技术",
+    "officialDirection": "信息技术",
+    "historyCode": "51",
+    "physicsCode": "15",
+    "plan2026": {
+      "history": 5,
+      "physics": 15
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 435,
+        "minRank": 68436,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 431,
+        "minRank": 228979,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 407,
+        "minRank": 67676,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 430,
+        "minRank": 211779,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": 386,
+        "minRank": 77213,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": 406,
+        "minRank": 196877,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-智能控制技术",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "智能控制技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "智能制造",
+    "officialDirection": "智能制造",
+    "historyCode": "54",
+    "physicsCode": "18",
+    "plan2026": {
+      "history": 7,
+      "physics": 13
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-大数据技术",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "大数据技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "信息技术",
+    "officialDirection": "信息技术",
+    "historyCode": "55",
+    "physicsCode": "19",
+    "plan2026": {
+      "history": 8,
+      "physics": 17
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 419,
+        "minRank": 71826,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 414,
+        "minRank": 236711,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-集成电路技术",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "集成电路技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "信息技术",
+    "officialDirection": "信息技术",
+    "historyCode": "56",
+    "physicsCode": "20",
+    "plan2026": {
+      "history": 5,
+      "physics": 25
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 415,
+        "minRank": 72707,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 415,
+        "minRank": 236353,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 393,
+        "minRank": 70636,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-人工智能技术应用",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "人工智能技术应用",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "信息技术",
+    "officialDirection": "信息技术",
+    "historyCode": "57",
+    "physicsCode": "21",
+    "plan2026": {
+      "history": 5,
+      "physics": 25
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 415,
+        "minRank": 72707,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 401,
+        "minRank": 241206,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-工业机器人技术",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "工业机器人技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "智能制造",
+    "officialDirection": "智能制造",
+    "historyCode": "59",
+    "physicsCode": "23",
+    "plan2026": {
+      "history": 5,
+      "physics": 20
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 417,
+        "minRank": 72276,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 423,
+        "minRank": 232954,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 420,
+        "minRank": 217053,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-机械制造及自动化",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "机械制造及自动化",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "智能制造",
+    "officialDirection": "智能制造",
+    "historyCode": "60",
+    "physicsCode": "24",
+    "plan2026": {
+      "history": 5,
+      "physics": 15
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 418,
+        "minRank": 72046,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 423,
+        "minRank": 232954,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 401,
+        "minRank": 68911,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 431,
+        "minRank": 211193,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-数控技术",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "数控技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "智能制造",
+    "officialDirection": "智能制造",
+    "historyCode": "62",
+    "physicsCode": "26",
+    "plan2026": {
+      "history": 5,
+      "physics": 15
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-汽车制造与试验技术",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "汽车制造与试验技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "智能制造",
+    "officialDirection": "智能制造",
+    "historyCode": "64",
+    "physicsCode": "28",
+    "plan2026": {
+      "history": 5,
+      "physics": 15
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 408,
+        "minRank": 74167,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 384,
+        "minRank": 245497,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-新能源汽车技术",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "新能源汽车技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "交通汽车",
+    "officialDirection": "交通汽车",
+    "historyCode": "65",
+    "physicsCode": "29",
+    "plan2026": {
+      "history": 5,
+      "physics": 15
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 416,
+        "minRank": 72471,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 409,
+        "minRank": 238640,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 398,
+        "minRank": 69534,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 428,
+        "minRank": 212890,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": 389,
+        "minRank": 76643,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": 399,
+        "minRank": 199765,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-大数据与会计",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "大数据与会计",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "财经商贸",
+    "officialDirection": "财经商贸",
+    "historyCode": "67",
+    "physicsCode": "31",
+    "plan2026": {
+      "history": 19,
+      "physics": 38
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 421,
+        "minRank": 71381,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 424,
+        "minRank": 232487,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 404,
+        "minRank": 68291,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 436,
+        "minRank": 208072,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": 389,
+        "minRank": 76643,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": 401,
+        "minRank": 198902,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-国际经济与贸易",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "国际经济与贸易",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "财经商贸",
+    "officialDirection": "财经商贸",
+    "historyCode": "68",
+    "physicsCode": "32",
+    "plan2026": {
+      "history": 6,
+      "physics": 13
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 407,
+        "minRank": 74399,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 289,
+        "minRank": 256583,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": 397,
+        "minRank": 200561,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-市场营销",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "市场营销",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "财经商贸",
+    "officialDirection": "财经商贸",
+    "historyCode": "69",
+    "physicsCode": "33",
+    "plan2026": {
+      "history": 6,
+      "physics": 13
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 408,
+        "minRank": 74167,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 391,
+        "minRank": 243878,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 394,
+        "minRank": 70424,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 419,
+        "minRank": 217528,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-现代物流管理",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "现代物流管理",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "财经商贸",
+    "officialDirection": "财经商贸",
+    "historyCode": "70",
+    "physicsCode": "34",
+    "plan2026": {
+      "history": 8,
+      "physics": 17
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 409,
+        "minRank": 73958,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 398,
+        "minRank": 242061,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 399,
+        "minRank": 69319,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 422,
+        "minRank": 216099,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-酒店管理与数字化运营",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "酒店管理与数字化运营",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "公共服务",
+    "officialDirection": "公共服务",
+    "historyCode": "71",
+    "physicsCode": "35",
+    "plan2026": {
+      "history": 7,
+      "physics": 14
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 407,
+        "minRank": 74399,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 263,
+        "minRank": 258394,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-专科批-电子商务",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "专科批",
+    "name": "电子商务",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "财经商贸",
+    "officialDirection": "财经商贸",
+    "historyCode": "72",
+    "physicsCode": "36",
+    "plan2026": {
+      "history": 8,
+      "physics": 17
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 408,
+        "minRank": 74167,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": 399,
+        "minRank": 241792,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "江苏-艺术专科批-环境艺术设计",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "艺术专科批",
+    "name": "环境艺术设计",
+    "tuition": 6800,
+    "duration": "三年",
+    "category": "绿色低碳",
+    "officialDirection": "绿色低碳",
+    "historyCode": "42",
+    "physicsCode": "06",
+    "plan2026": {
+      "history": 28,
+      "physics": 6
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": "报考该专业有色盲要求，具体请查阅学校招生章程。"
+  },
+  {
+    "id": "江苏-艺术专科批-数字媒体艺术设计",
+    "province": "江苏",
+    "schoolCode": "1278",
+    "batch": "艺术专科批",
+    "name": "数字媒体艺术设计",
+    "tuition": 6800,
+    "duration": "三年",
+    "category": "数字创意",
+    "officialDirection": "数字创意",
+    "historyCode": "43",
+    "physicsCode": "07",
+    "plan2026": {
+      "history": 24,
+      "physics": 5
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "01",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 407,
+        "fallbackMinRank": 74399
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "02",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 384,
+        "fallbackMinRank": 245497
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 392,
+        "schoolLineRank": 70857,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 419,
+        "schoolLineRank": 217528,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 220,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "贵州-专科批-工程造价",
+    "province": "贵州",
+    "schoolCode": "1852",
+    "batch": "专科批",
+    "name": "工程造价",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "土木建筑",
+    "officialDirection": "土木建筑",
+    "historyCode": "40",
+    "physicsCode": "04",
+    "plan2026": {
+      "history": 2,
+      "physics": 3
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": 343,
+        "fallbackMinRank": 79987
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": 323,
+        "fallbackMinRank": 192321
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 304,
+        "schoolLineRank": 91957,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 284,
+        "schoolLineRank": 203921,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "贵州-专科批-现代纺织技术",
+    "province": "贵州",
+    "schoolCode": "1852",
+    "batch": "专科批",
+    "name": "现代纺织技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "现代纺织",
+    "officialDirection": "现代纺织",
+    "historyCode": "44",
+    "physicsCode": "08",
+    "plan2026": {
+      "history": 2,
+      "physics": 3
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 411,
+        "minRank": 59332,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": 343,
+        "fallbackMinRank": 79987
+      },
+      "physics": {
+        "minScore": 346,
+        "minRank": 183224,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": 323,
+        "fallbackMinRank": 192321
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 304,
+        "schoolLineRank": 91957,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 284,
+        "schoolLineRank": 203921,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "贵州-专科批-机械制造及自动化",
+    "province": "贵州",
+    "schoolCode": "1852",
+    "batch": "专科批",
+    "name": "机械制造及自动化",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "智能制造",
+    "officialDirection": "智能制造",
+    "historyCode": "60",
+    "physicsCode": "24",
+    "plan2026": {
+      "history": 2,
+      "physics": 3
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": 343,
+        "fallbackMinRank": 79987
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": 323,
+        "fallbackMinRank": 192321
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 304,
+        "schoolLineRank": 91957,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 284,
+        "schoolLineRank": 203921,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "贵州-专科批-大数据与会计",
+    "province": "贵州",
+    "schoolCode": "1852",
+    "batch": "专科批",
+    "name": "大数据与会计",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "财经商贸",
+    "officialDirection": "财经商贸",
+    "historyCode": "67",
+    "physicsCode": "31",
+    "plan2026": {
+      "history": 2,
+      "physics": 3
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 434,
+        "minRank": 49662,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": 343,
+        "fallbackMinRank": 79987
+      },
+      "physics": {
+        "minScore": 376,
+        "minRank": 165733,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": 323,
+        "fallbackMinRank": 192321
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 304,
+        "schoolLineRank": 91957,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 284,
+        "schoolLineRank": 203921,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "安徽-专科批-纺织品检验与贸易",
+    "province": "安徽",
+    "schoolCode": "2212",
+    "batch": "专科批",
+    "name": "纺织品检验与贸易",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "现代纺织",
+    "officialDirection": "现代纺织",
+    "historyCode": "45",
+    "physicsCode": "09",
+    "plan2026": {
+      "history": 2,
+      "physics": 2
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 392,
+        "minRank": 88976,
+        "controlLine": 200,
+        "groupCode": "001",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 392,
+        "fallbackMinRank": 89037
+      },
+      "physics": {
+        "minScore": 422,
+        "minRank": 237274,
+        "controlLine": 200,
+        "groupCode": "001",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 422,
+        "fallbackMinRank": 237274
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 346,
+        "schoolLineRank": 100713,
+        "controlLine": 200,
+        "groupCode": "2235（L001）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 409,
+        "schoolLineRank": 237989,
+        "controlLine": 200,
+        "groupCode": "2235（W001）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": 315,
+        "minRank": 119974,
+        "controlLine": 200,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": 363,
+        "minRank": 234072,
+        "controlLine": 200,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "安徽-专科批-电气自动化技术",
+    "province": "安徽",
+    "schoolCode": "2212",
+    "batch": "专科批",
+    "name": "电气自动化技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "智能制造",
+    "officialDirection": "智能制造",
+    "historyCode": "49",
+    "physicsCode": "13",
+    "plan2026": {
+      "history": 3,
+      "physics": 7
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "001",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 392,
+        "fallbackMinRank": 89037
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "001",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 422,
+        "fallbackMinRank": 237274
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 346,
+        "schoolLineRank": 100713,
+        "controlLine": 200,
+        "groupCode": "2235（L001）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 409,
+        "schoolLineRank": 237989,
+        "controlLine": 200,
+        "groupCode": "2235（W001）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "安徽-专科批-电子信息工程技术",
+    "province": "安徽",
+    "schoolCode": "2212",
+    "batch": "专科批",
+    "name": "电子信息工程技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "信息技术",
+    "officialDirection": "信息技术",
+    "historyCode": "50",
+    "physicsCode": "14",
+    "plan2026": {
+      "history": 3,
+      "physics": 7
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 437,
+        "minRank": 340828,
+        "controlLine": 200,
+        "groupCode": "001",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 392,
+        "fallbackMinRank": 89037
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "001",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 422,
+        "fallbackMinRank": 237274
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 346,
+        "schoolLineRank": 100713,
+        "controlLine": 200,
+        "groupCode": "2235（L001）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 409,
+        "schoolLineRank": 237989,
+        "controlLine": 200,
+        "groupCode": "2235（W001）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "安徽-专科批-人工智能技术应用",
+    "province": "安徽",
+    "schoolCode": "2212",
+    "batch": "专科批",
+    "name": "人工智能技术应用",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "信息技术",
+    "officialDirection": "信息技术",
+    "historyCode": "57",
+    "physicsCode": "21",
+    "plan2026": {
+      "history": 5,
+      "physics": 10
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 392,
+        "minRank": 89037,
+        "controlLine": 200,
+        "groupCode": "001",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 392,
+        "fallbackMinRank": 89037
+      },
+      "physics": {
+        "minScore": 423,
+        "minRank": 235993,
+        "controlLine": 200,
+        "groupCode": "001",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 422,
+        "fallbackMinRank": 237274
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 346,
+        "schoolLineRank": 100713,
+        "controlLine": 200,
+        "groupCode": "2235（L001）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 409,
+        "schoolLineRank": 237989,
+        "controlLine": 200,
+        "groupCode": "2235（W001）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "安徽-专科批-大数据与会计",
+    "province": "安徽",
+    "schoolCode": "2212",
+    "batch": "专科批",
+    "name": "大数据与会计",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "财经商贸",
+    "officialDirection": "财经商贸",
+    "historyCode": "67",
+    "physicsCode": "31",
+    "plan2026": {
+      "history": 5,
+      "physics": 9
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 456,
+        "minRank": 297036,
+        "controlLine": 200,
+        "groupCode": "001",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 392,
+        "fallbackMinRank": 89037
+      },
+      "physics": {
+        "minScore": 425,
+        "minRank": 233663,
+        "controlLine": 200,
+        "groupCode": "001",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 422,
+        "fallbackMinRank": 237274
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 346,
+        "schoolLineRank": 100713,
+        "controlLine": 200,
+        "groupCode": "2235（L001）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 409,
+        "schoolLineRank": 237989,
+        "controlLine": 200,
+        "groupCode": "2235（W001）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "安徽-专科批-国际经济与贸易",
+    "province": "安徽",
+    "schoolCode": "2212",
+    "batch": "专科批",
+    "name": "国际经济与贸易",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "财经商贸",
+    "officialDirection": "财经商贸",
+    "historyCode": "68",
+    "physicsCode": "32",
+    "plan2026": {
+      "history": 3,
+      "physics": 4
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 394,
+        "minRank": 87600,
+        "controlLine": 200,
+        "groupCode": "001",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 392,
+        "fallbackMinRank": 89037
+      },
+      "physics": {
+        "minScore": 423,
+        "minRank": 236472,
+        "controlLine": 200,
+        "groupCode": "001",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 422,
+        "fallbackMinRank": 237274
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 346,
+        "schoolLineRank": 100713,
+        "controlLine": 200,
+        "groupCode": "2235（L001）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 346,
+        "minRank": 100774,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 409,
+        "schoolLineRank": 237989,
+        "controlLine": 200,
+        "groupCode": "2235（W001）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 409,
+        "minRank": 238632,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": 314,
+        "minRank": 120433,
+        "controlLine": 200,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": 375,
+        "minRank": 223724,
+        "controlLine": 200,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "山东-专科批-纺织品检验与贸易",
+    "province": "山东",
+    "schoolCode": "B288",
+    "batch": "专科批",
+    "name": "纺织品检验与贸易",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "现代纺织",
+    "officialDirection": "现代纺织",
+    "historyCode": "",
+    "physicsCode": "09",
+    "plan2026": {
+      "history": 0,
+      "physics": 4
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": null,
+        "fallbackMinRank": null
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 150,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": 410,
+        "fallbackMinRank": 401719
+      }
+    },
+    "admission2024": {
+      "history": {
+        "minScore": null,
+        "minRank": null
+      },
+      "physics": {
+        "schoolLineScore": 421,
+        "schoolLineRank": 368398,
+        "controlLine": 150,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null
+      },
+      "physics": {
+        "minScore": 405,
+        "minRank": 395865,
+        "controlLine": 150,
+        "groupCode": null,
+        "subjectRequirement": "不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "山东-专科批-集成电路技术",
+    "province": "山东",
+    "schoolCode": "B288",
+    "batch": "专科批",
+    "name": "集成电路技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "信息技术",
+    "officialDirection": "信息技术",
+    "historyCode": "",
+    "physicsCode": "20",
+    "plan2026": {
+      "history": 0,
+      "physics": 8
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": null,
+        "fallbackMinRank": null
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 150,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": 410,
+        "fallbackMinRank": 401719
+      }
+    },
+    "admission2024": {
+      "history": {
+        "minScore": null,
+        "minRank": null
+      },
+      "physics": {
+        "schoolLineScore": 421,
+        "schoolLineRank": 368398,
+        "controlLine": 150,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 150,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "山东-专科批-人工智能技术应用",
+    "province": "山东",
+    "schoolCode": "B288",
+    "batch": "专科批",
+    "name": "人工智能技术应用",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "信息技术",
+    "officialDirection": "信息技术",
+    "historyCode": "",
+    "physicsCode": "21",
+    "plan2026": {
+      "history": 0,
+      "physics": 5
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": null,
+        "fallbackMinRank": null
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 150,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": 410,
+        "fallbackMinRank": 401719
+      }
+    },
+    "admission2024": {
+      "history": {
+        "minScore": null,
+        "minRank": null
+      },
+      "physics": {
+        "schoolLineScore": 421,
+        "schoolLineRank": 368398,
+        "controlLine": 150,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 150,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "山东-专科批-机电一体化技术",
+    "province": "山东",
+    "schoolCode": "B288",
+    "batch": "专科批",
+    "name": "机电一体化技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "综合类",
+    "officialDirection": "综合类",
+    "historyCode": "",
+    "physicsCode": "22",
+    "plan2026": {
+      "history": 0,
+      "physics": 6
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": null,
+        "fallbackMinRank": null
+      },
+      "physics": {
+        "minScore": 437,
+        "minRank": 341758,
+        "controlLine": 150,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": 410,
+        "fallbackMinRank": 401719
+      }
+    },
+    "admission2024": {
+      "history": {
+        "minScore": null,
+        "minRank": null
+      },
+      "physics": {
+        "schoolLineScore": 421,
+        "schoolLineRank": 368398,
+        "controlLine": 150,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 150,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "山东-专科批-大数据与会计",
+    "province": "山东",
+    "schoolCode": "B288",
+    "batch": "专科批",
+    "name": "大数据与会计",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "财经商贸",
+    "officialDirection": "财经商贸",
+    "historyCode": "",
+    "physicsCode": "31",
+    "plan2026": {
+      "history": 0,
+      "physics": 10
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": null,
+        "fallbackMinRank": null
+      },
+      "physics": {
+        "minScore": 456,
+        "minRank": 297036,
+        "controlLine": 150,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": 410,
+        "fallbackMinRank": 401719
+      }
+    },
+    "admission2024": {
+      "history": {
+        "minScore": null,
+        "minRank": null
+      },
+      "physics": {
+        "schoolLineScore": 421,
+        "schoolLineRank": 368398,
+        "controlLine": 150,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 150,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "山东-专科批-电子商务",
+    "province": "山东",
+    "schoolCode": "B288",
+    "batch": "专科批",
+    "name": "电子商务",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "财经商贸",
+    "officialDirection": "财经商贸",
+    "historyCode": "",
+    "physicsCode": "36",
+    "plan2026": {
+      "history": 0,
+      "physics": 7
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": null,
+        "fallbackMinRank": null
+      },
+      "physics": {
+        "minScore": 433,
+        "minRank": 351898,
+        "controlLine": 150,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "fallbackMinScore": 410,
+        "fallbackMinRank": 401719
+      }
+    },
+    "admission2024": {
+      "history": {
+        "minScore": null,
+        "minRank": null
+      },
+      "physics": {
+        "schoolLineScore": 421,
+        "schoolLineRank": 368398,
+        "controlLine": 150,
+        "groupCode": null,
+        "subjectRequirement": "不限",
+        "minScore": 421,
+        "minRank": 370476,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 150,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "河南-专科批-建筑工程技术",
+    "province": "河南",
+    "schoolCode": "8534",
+    "batch": "专科批",
+    "name": "建筑工程技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "土木建筑",
+    "officialDirection": "土木建筑",
+    "historyCode": "39",
+    "physicsCode": "03",
+    "plan2026": {
+      "history": 3,
+      "physics": 6
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 367,
+        "minRank": 377065,
+        "controlLine": 185,
+        "groupCode": "102",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 440,
+        "fallbackMinRank": 123858
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 185,
+        "groupCode": "101",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 415,
+        "fallbackMinRank": 369055
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 368,
+        "schoolLineRank": 160737,
+        "controlLine": 185,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "minScore": 368,
+        "minRank": 160737,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 367,
+        "schoolLineRank": 377065,
+        "controlLine": 185,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "minScore": 367,
+        "minRank": 377065,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "河南-专科批-建筑智能化工程技术",
+    "province": "河南",
+    "schoolCode": "8534",
+    "batch": "专科批",
+    "name": "建筑智能化工程技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "土木建筑",
+    "officialDirection": "土木建筑",
+    "historyCode": "41",
+    "physicsCode": "05",
+    "plan2026": {
+      "history": 3,
+      "physics": 7
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 185,
+        "groupCode": "102",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 440,
+        "fallbackMinRank": 123858
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 185,
+        "groupCode": "101",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 415,
+        "fallbackMinRank": 369055
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 368,
+        "schoolLineRank": 160737,
+        "controlLine": 185,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 367,
+        "schoolLineRank": 377065,
+        "controlLine": 185,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "河南-专科批-集成电路技术",
+    "province": "河南",
+    "schoolCode": "8534",
+    "batch": "专科批",
+    "name": "集成电路技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "信息技术",
+    "officialDirection": "信息技术",
+    "historyCode": "56",
+    "physicsCode": "20",
+    "plan2026": {
+      "history": 3,
+      "physics": 7
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 185,
+        "groupCode": "102",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 440,
+        "fallbackMinRank": 123858
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 185,
+        "groupCode": "101",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 415,
+        "fallbackMinRank": 369055
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 368,
+        "schoolLineRank": 160737,
+        "controlLine": 185,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 367,
+        "schoolLineRank": 377065,
+        "controlLine": 185,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "河南-专科批-机电一体化技术",
+    "province": "河南",
+    "schoolCode": "8534",
+    "batch": "专科批",
+    "name": "机电一体化技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "综合类",
+    "officialDirection": "综合类",
+    "historyCode": "58",
+    "physicsCode": "22",
+    "plan2026": {
+      "history": 3,
+      "physics": 5
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 374,
+        "minRank": 365905,
+        "controlLine": 185,
+        "groupCode": "102",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 440,
+        "fallbackMinRank": 123858
+      },
+      "physics": {
+        "minScore": 361,
+        "minRank": 183887,
+        "controlLine": 185,
+        "groupCode": "101",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 415,
+        "fallbackMinRank": 369055
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 368,
+        "schoolLineRank": 160737,
+        "controlLine": 185,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "minScore": 376,
+        "minRank": 151664,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 367,
+        "schoolLineRank": 377065,
+        "controlLine": 185,
+        "groupCode": null,
+        "subjectRequirement": null,
+        "minScore": 374,
+        "minRank": 365905,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "河南-专科批-大数据与会计",
+    "province": "河南",
+    "schoolCode": "8534",
+    "batch": "专科批",
+    "name": "大数据与会计",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "财经商贸",
+    "officialDirection": "财经商贸",
+    "historyCode": "67",
+    "physicsCode": "31",
+    "plan2026": {
+      "history": 5,
+      "physics": 10
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 185,
+        "groupCode": "102",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 440,
+        "fallbackMinRank": 123858
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 185,
+        "groupCode": "101",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 415,
+        "fallbackMinRank": 369055
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 368,
+        "schoolLineRank": 160737,
+        "controlLine": 185,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 367,
+        "schoolLineRank": 377065,
+        "controlLine": 185,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "河南-专科批-电子商务",
+    "province": "河南",
+    "schoolCode": "8534",
+    "batch": "专科批",
+    "name": "电子商务",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "财经商贸",
+    "officialDirection": "财经商贸",
+    "historyCode": "72",
+    "physicsCode": "36",
+    "plan2026": {
+      "history": 3,
+      "physics": 5
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 185,
+        "groupCode": "102",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 440,
+        "fallbackMinRank": 123858
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 185,
+        "groupCode": "101",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 415,
+        "fallbackMinRank": 369055
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 368,
+        "schoolLineRank": 160737,
+        "controlLine": 185,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 367,
+        "schoolLineRank": 377065,
+        "controlLine": 185,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": null,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "广西-专科批-建筑智能化工程技术",
+    "province": "广西",
+    "schoolCode": "11288",
+    "batch": "专科批",
+    "name": "建筑智能化工程技术",
+    "tuition": 4700,
+    "duration": "三年",
+    "category": "土木建筑",
+    "officialDirection": "土木建筑",
+    "historyCode": "41",
+    "physicsCode": "05",
+    "plan2026": {
+      "history": 2,
+      "physics": 3
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 5,
+      "female": 3,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "101",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 352,
+        "fallbackMinRank": 79274
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "102",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 352,
+        "fallbackMinRank": 192082
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 303,
+        "schoolLineRank": 104730,
+        "controlLine": 200,
+        "groupCode": "（101）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 319,
+        "schoolLineRank": 203950,
+        "controlLine": 200,
+        "groupCode": "（102）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "广西-专科批-纺织品检验与贸易",
+    "province": "广西",
+    "schoolCode": "11288",
+    "batch": "专科批",
+    "name": "纺织品检验与贸易",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "现代纺织",
+    "officialDirection": "现代纺织",
+    "historyCode": "45",
+    "physicsCode": "09",
+    "plan2026": {
+      "history": 2,
+      "physics": 3
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 353,
+        "minRank": 78740,
+        "controlLine": 200,
+        "groupCode": "101",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 352,
+        "fallbackMinRank": 79274
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "102",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 352,
+        "fallbackMinRank": 192082
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 303,
+        "schoolLineRank": 104730,
+        "controlLine": 200,
+        "groupCode": "（101）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 319,
+        "schoolLineRank": 203950,
+        "controlLine": 200,
+        "groupCode": "（102）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": 350,
+        "minRank": 103878,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": 298,
+        "minRank": 190047,
+        "controlLine": 180,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "广西-专科批-电子信息工程技术",
+    "province": "广西",
+    "schoolCode": "11288",
+    "batch": "专科批",
+    "name": "电子信息工程技术",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "信息技术",
+    "officialDirection": "信息技术",
+    "historyCode": "50",
+    "physicsCode": "14",
+    "plan2026": {
+      "history": 2,
+      "physics": 3
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 4,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "101",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 352,
+        "fallbackMinRank": 79274
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 200,
+        "groupCode": "102",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 352,
+        "fallbackMinRank": 192082
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 303,
+        "schoolLineRank": 104730,
+        "controlLine": 200,
+        "groupCode": "（101）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 319,
+        "schoolLineRank": 203950,
+        "controlLine": 200,
+        "groupCode": "（102）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": null,
+        "minRank": null,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  },
+  {
+    "id": "广西-专科批-市场营销",
+    "province": "广西",
+    "schoolCode": "11288",
+    "batch": "专科批",
+    "name": "市场营销",
+    "tuition": 5300,
+    "duration": "三年",
+    "category": "财经商贸",
+    "officialDirection": "财经商贸",
+    "historyCode": "69",
+    "physicsCode": "33",
+    "plan2026": {
+      "history": 2,
+      "physics": 3
+    },
+    "subjectRequirement": [],
+    "genderFit": {
+      "male": 4,
+      "female": 5,
+      "unknown": 4
+    },
+    "admission2025": {
+      "history": {
+        "minScore": 362,
+        "minRank": 74013,
+        "controlLine": 200,
+        "groupCode": "101",
+        "subjectRequirement": "首选历史，再选不限",
+        "fallbackMinScore": 352,
+        "fallbackMinRank": 79274
+      },
+      "physics": {
+        "minScore": 358,
+        "minRank": 186589,
+        "controlLine": 200,
+        "groupCode": "102",
+        "subjectRequirement": "首选物理，再选不限",
+        "fallbackMinScore": 352,
+        "fallbackMinRank": 192082
+      }
+    },
+    "admission2024": {
+      "history": {
+        "schoolLineScore": 303,
+        "schoolLineRank": 104730,
+        "controlLine": 200,
+        "groupCode": "（101）",
+        "subjectRequirement": "首选历史，再选不限",
+        "minScore": 303,
+        "minRank": 104730,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "schoolLineScore": 319,
+        "schoolLineRank": 203950,
+        "controlLine": 200,
+        "groupCode": "（102）",
+        "subjectRequirement": "首选物理，再选不限",
+        "minScore": 320,
+        "minRank": 203199,
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "admission2023": {
+      "history": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": null,
+        "minRank": null,
+        "controlLine": 180,
+        "groupCode": "",
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/province_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "note": ""
+  }
+]

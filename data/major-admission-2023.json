@@ -1,0 +1,332 @@
+{
+  "江苏": {
+    "计算机网络技术": {
+      "physics": {
+        "minScore": 406,
+        "minRank": 196877,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "history": {
+        "minScore": 386,
+        "minRank": 77213,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "大数据与会计": {
+      "physics": {
+        "minScore": 401,
+        "minRank": 198902,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "history": {
+        "minScore": 389,
+        "minRank": 76643,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "新能源汽车技术": {
+      "physics": {
+        "minScore": 399,
+        "minRank": 199765,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "history": {
+        "minScore": 389,
+        "minRank": 76643,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "国际经济与贸易": {
+      "physics": {
+        "minScore": 397,
+        "minRank": 200561,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "纺织品检验与贸易": {
+      "physics": {
+        "minScore": 397,
+        "minRank": 200561,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "history": {
+        "minScore": 383,
+        "minRank": 77747,
+        "groupCode": "（01）",
+        "subjectRequirement": "首选历史，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "现代纺织技术": {
+      "physics": {
+        "minScore": 397,
+        "minRank": 200561,
+        "groupCode": "（02）",
+        "subjectRequirement": "首选物理，再选不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    }
+  },
+  "安徽": {
+    "国际经济与贸易": {
+      "physics": {
+        "minScore": 375,
+        "minRank": 223724,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "history": {
+        "minScore": 314,
+        "minRank": 120433,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "计算机网络技术": {
+      "physics": {
+        "minScore": 365,
+        "minRank": 232413,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "history": {
+        "minScore": 323,
+        "minRank": 116264,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "纺织品检验与贸易": {
+      "physics": {
+        "minScore": 363,
+        "minRank": 234072,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "history": {
+        "minScore": 315,
+        "minRank": 119974,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "建筑室内设计": {
+      "physics": {
+        "minScore": 359,
+        "minRank": 237429,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "history": {
+        "minScore": 325,
+        "minRank": 115278,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "新能源汽车技术": {
+      "physics": {
+        "minScore": 358,
+        "minRank": 238206,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "history": {
+        "minScore": 318,
+        "minRank": 118640,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    }
+  },
+  "山东": {
+    "计算机网络技术": {
+      "physics": {
+        "minScore": 433,
+        "minRank": 332445,
+        "groupCode": null,
+        "subjectRequirement": "不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "建筑室内设计": {
+      "physics": {
+        "minScore": 420,
+        "minRank": 362436,
+        "groupCode": null,
+        "subjectRequirement": "不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "新能源汽车技术": {
+      "physics": {
+        "minScore": 419,
+        "minRank": 364660,
+        "groupCode": null,
+        "subjectRequirement": "不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "国际经济与贸易": {
+      "physics": {
+        "minScore": 418,
+        "minRank": 366928,
+        "groupCode": null,
+        "subjectRequirement": "不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "纺织品检验与贸易": {
+      "physics": {
+        "minScore": 405,
+        "minRank": 395865,
+        "groupCode": null,
+        "subjectRequirement": "不限",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    }
+  },
+  "广西": {
+    "建筑室内设计": {
+      "history": {
+        "minScore": 360,
+        "minRank": 98224,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": 302,
+        "minRank": 187341,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "新能源汽车技术": {
+      "history": {
+        "minScore": 354,
+        "minRank": 101702,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": 297,
+        "minRank": 190680,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "机电一体化技术": {
+      "history": {
+        "minScore": 352,
+        "minRank": 102821,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": 294,
+        "minRank": 192647,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "国际经济与贸易": {
+      "history": {
+        "minScore": 351,
+        "minRank": 103356,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": 325,
+        "minRank": 170108,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    },
+    "纺织品检验与贸易": {
+      "history": {
+        "minScore": 350,
+        "minRank": 103878,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      },
+      "physics": {
+        "minScore": 298,
+        "minRank": 190047,
+        "groupCode": null,
+        "subjectRequirement": "",
+        "source": "gaokao.cn v1/school/special_score",
+        "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+      }
+    }
+  }
+}

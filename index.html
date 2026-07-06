@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+    <meta name="googlebot" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+    <meta name="baiduspider" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+    <title>沙洲职业工学院同校专业推荐</title>
+    <script>document.documentElement.classList.add('auth-pending');</script>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="tool-header">
+        <div>
+          <p class="eyebrow">内部志愿辅助工具</p>
+          <h1>沙洲职业工学院同校专业推荐</h1>
+          <p class="subtitle">先填写考生条件，再选择再选科目，点击查询后生成冲稳保专业排序建议。</p>
+        </div>
+        <nav class="header-actions" aria-label="页面导航">
+          <a class="nav-button" href="./school.html">学校介绍</a>
+        </nav>
+      </section>
+
+      <form class="panel form-panel" id="candidate-form">
+        <div class="panel-heading">
+          <h2>1. 填写考生条件</h2>
+          <button class="ghost-button" type="button" id="reset-button">重置</button>
+        </div>
+
+        <div class="form-row">
+          <label>
+            考生省份
+            <select name="province"></select>
+          </label>
+
+          <label>
+            高考分数
+            <input name="score" type="number" min="0" max="900" value="0">
+          </label>
+
+          <label>
+            全省位次
+            <input name="rank" type="number" min="0" value="0">
+          </label>
+
+          <label>
+            批次
+            <select name="batch">
+              <option value="专科普通批">专科普通批</option>
+              <option value="艺术专科批">艺术专科批</option>
+            </select>
+          </label>
+
+          <label>
+            性别
+            <select name="gender">
+              <option value="unknown">不区分</option>
+              <option value="male">男生</option>
+              <option value="female">女生</option>
+            </select>
+          </label>
+        </div>
+
+        <fieldset>
+          <legend>2. 选择再选科目</legend>
+          <div class="chip-group" id="subject-group">
+            <label><input type="checkbox" name="subjects" value="物理" checked>物理</label>
+            <label><input type="checkbox" name="subjects" value="历史">历史</label>
+            <label><input type="checkbox" name="subjects" value="化学">化学</label>
+            <label><input type="checkbox" name="subjects" value="生物">生物</label>
+            <label><input type="checkbox" name="subjects" value="政治">政治</label>
+            <label><input type="checkbox" name="subjects" value="地理">地理</label>
+          </div>
+        </fieldset>
+
+        <div class="notice compact">
+          <strong>排序口径</strong>
+          <span>先过滤省份、批次、选科，再按 2025 专业组投档线位次、2026 计划数和性别适配综合排序；河南暂无投档线时按计划数作相对参考。</span>
+        </div>
+
+        <div class="action-row">
+          <button class="primary-button" type="submit">查询推荐专业</button>
+        </div>
+      </form>
+
+      <section class="workspace">
+        <section class="results-column">
+          <div class="summary-row" id="summary-row"></div>
+          <div class="result-toolbar" id="result-toolbar" hidden>
+            <label class="sort-control">
+              排序方式
+              <select id="sort-select" name="sort">
+                <option value="recommend">综合推荐</option>
+                <option value="code">专业代码</option>
+                <option value="plan">计划人数</option>
+                <option value="probability">录取概率</option>
+              </select>
+            </label>
+          </div>
+          <div class="bucket-tabs" id="bucket-tabs"></div>
+          <div class="recommendations" id="recommendations"></div>
+        </section>
+      </section>
+
+      <section class="wechat-card" aria-label="微信二维码">
+        <div class="wechat-copy">
+          <p class="eyebrow">微信咨询</p>
+          <h2>扫码添加招生咨询微信</h2>
+          <p>如需进一步了解专业排序、志愿填报建议或招生计划口径，可扫码添加微信联系。</p>
+        </div>
+        <img src="./assets/wechat-qr.png" alt="微信二维码">
+      </section>
+
+      <footer class="data-footer">
+        <span>来源：沙洲职业工学院官网招生指南，各个招生网站</span>
+      </footer>
+    </main>
+    <script src="./auth.js"></script>
+    <script src="./app.bundle.js"></script>
+  </body>
+</html>

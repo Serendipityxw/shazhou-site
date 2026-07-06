@@ -1,0 +1,135 @@
+{
+  "江苏": {
+    "history": {
+      "schoolLineScore": 392,
+      "schoolLineRank": 70857,
+      "controlLine": 220,
+      "groupCode": "（01）",
+      "subjectRequirement": "首选历史，再选不限",
+      "minScore": 392,
+      "minRank": 70857,
+      "source": "gaokao.cn v1/school/province_score",
+      "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+    },
+    "physics": {
+      "schoolLineScore": 419,
+      "schoolLineRank": 217528,
+      "controlLine": 220,
+      "groupCode": "（02）",
+      "subjectRequirement": "首选物理，再选不限",
+      "minScore": 419,
+      "minRank": 217528,
+      "source": "gaokao.cn v1/school/province_score",
+      "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+    }
+  },
+  "安徽": {
+    "history": {
+      "schoolLineScore": 346,
+      "schoolLineRank": 100713,
+      "controlLine": 200,
+      "groupCode": "2235（L001）",
+      "subjectRequirement": "首选历史，再选不限",
+      "minScore": 346,
+      "minRank": 100713,
+      "source": "gaokao.cn v1/school/province_score",
+      "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+    },
+    "physics": {
+      "schoolLineScore": 409,
+      "schoolLineRank": 237989,
+      "controlLine": 200,
+      "groupCode": "2235（W001）",
+      "subjectRequirement": "首选物理，再选不限",
+      "minScore": 409,
+      "minRank": 237989,
+      "source": "gaokao.cn v1/school/province_score",
+      "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+    }
+  },
+  "山东": {
+    "physics": {
+      "schoolLineScore": 421,
+      "schoolLineRank": 368398,
+      "controlLine": 150,
+      "groupCode": "",
+      "subjectRequirement": "",
+      "minScore": 421,
+      "minRank": 368398,
+      "source": "gaokao.cn v1/school/province_score",
+      "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+    }
+  },
+  "河南": {
+    "physics": {
+      "schoolLineScore": 367,
+      "schoolLineRank": 377065,
+      "controlLine": 185,
+      "groupCode": "",
+      "subjectRequirement": "",
+      "minScore": 367,
+      "minRank": 377065,
+      "source": "gaokao.cn v1/school/province_score",
+      "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+    },
+    "history": {
+      "schoolLineScore": 368,
+      "schoolLineRank": 160737,
+      "controlLine": 185,
+      "groupCode": "",
+      "subjectRequirement": "",
+      "minScore": 368,
+      "minRank": 160737,
+      "source": "gaokao.cn v1/school/province_score",
+      "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+    }
+  },
+  "广西": {
+    "history": {
+      "schoolLineScore": 303,
+      "schoolLineRank": 104730,
+      "controlLine": 200,
+      "groupCode": "（101）",
+      "subjectRequirement": "首选历史，再选不限",
+      "minScore": 303,
+      "minRank": 104730,
+      "source": "gaokao.cn v1/school/province_score",
+      "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+    },
+    "physics": {
+      "schoolLineScore": 319,
+      "schoolLineRank": 203950,
+      "controlLine": 200,
+      "groupCode": "（102）",
+      "subjectRequirement": "首选物理，再选不限",
+      "minScore": 319,
+      "minRank": 203950,
+      "source": "gaokao.cn v1/school/province_score",
+      "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+    }
+  },
+  "贵州": {
+    "history": {
+      "schoolLineScore": 304,
+      "schoolLineRank": 91957,
+      "controlLine": 180,
+      "groupCode": "",
+      "subjectRequirement": "",
+      "minScore": 304,
+      "minRank": 91957,
+      "source": "gaokao.cn v1/school/province_score",
+      "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+    },
+    "physics": {
+      "schoolLineScore": 284,
+      "schoolLineRank": 203921,
+      "controlLine": 180,
+      "groupCode": "",
+      "subjectRequirement": "",
+      "minScore": 284,
+      "minRank": 203921,
+      "source": "gaokao.cn v1/school/province_score",
+      "sourceUrl": "https://www.gaokao.cn/school/2206/provinceline"
+    }
+  }
+}
